@@ -1,0 +1,12 @@
+E:\.NET practice\EmployeeManagementSystem\EMS.Domain\bin\Debug\net8.0\EMS.Domain.deps.json
+E:\.NET practice\EmployeeManagementSystem\EMS.Domain\bin\Debug\net8.0\EMS.Domain.dll
+E:\.NET practice\EmployeeManagementSystem\EMS.Domain\bin\Debug\net8.0\EMS.Domain.pdb
+E:\.NET practice\EmployeeManagementSystem\EMS.Domain\obj\Debug\net8.0\EMS.Domain.GeneratedMSBuildEditorConfig.editorconfig
+E:\.NET practice\EmployeeManagementSystem\EMS.Domain\obj\Debug\net8.0\EMS.Domain.AssemblyInfoInputs.cache
+E:\.NET practice\EmployeeManagementSystem\EMS.Domain\obj\Debug\net8.0\EMS.Domain.AssemblyInfo.cs
+E:\.NET practice\EmployeeManagementSystem\EMS.Domain\obj\Debug\net8.0\EMS.Domain.csproj.CoreCompileInputs.cache
+E:\.NET practice\EmployeeManagementSystem\EMS.Domain\obj\Debug\net8.0\EMS.Domain.sourcelink.json
+E:\.NET practice\EmployeeManagementSystem\EMS.Domain\obj\Debug\net8.0\EMS.Domain.dll
+E:\.NET practice\EmployeeManagementSystem\EMS.Domain\obj\Debug\net8.0\refint\EMS.Domain.dll
+E:\.NET practice\EmployeeManagementSystem\EMS.Domain\obj\Debug\net8.0\EMS.Domain.pdb
+E:\.NET practice\EmployeeManagementSystem\EMS.Domain\obj\Debug\net8.0\ref\EMS.Domain.dll
